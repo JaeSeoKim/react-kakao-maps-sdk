@@ -51,7 +51,7 @@ const RoadviewCustomOverlayStyle = () => (
       display: block;
       background: #d95050;
       background: #d95050
-        url(https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/arrow_white.png)
+        url(https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/arrow_white.png)
         no-repeat right 14px center;
       text-decoration: none;
       color: #fff;
@@ -60,7 +60,7 @@ const RoadviewCustomOverlayStyle = () => (
       border-radius: 6px 6px 0 0;
     }
     .overlay_info a strong {
-      background: url(https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/place_icon.png)
+      background: url(https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/place_icon.png)
         no-repeat;
       padding-left: 27px;
     }
@@ -90,7 +90,7 @@ const RoadviewCustomOverlayStyle = () => (
       bottom: -12px;
       width: 22px;
       height: 12px;
-      background: url(https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/vertex_white.png)
+      background: url(https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/vertex_white.png)
         no-repeat 0 bottom;
     }
     `}</style>
@@ -108,7 +108,7 @@ const CustomOverlay1Style = () => (
       vertical-align: top;
     }
     .label .left {
-      background: url("https://t1.daumcdn.net/localimg/localimages/07/2011/map/storeview/tip_l.png")
+      background: url("https://t1.kakaocdn.net/localimg/localimages/07/2011/map/storeview/tip_l.png")
         no-repeat;
       display: inline-block;
       height: 24px;
@@ -117,7 +117,7 @@ const CustomOverlay1Style = () => (
       width: 7px;
     }
     .label .center {
-      background: url(https://t1.daumcdn.net/localimg/localimages/07/2011/map/storeview/tip_bg.png)
+      background: url(https://t1.kakaocdn.net/localimg/localimages/07/2011/map/storeview/tip_bg.png)
         repeat-x;
       display: inline-block;
       height: 24px;
@@ -125,7 +125,7 @@ const CustomOverlay1Style = () => (
       line-height: 24px;
     }
     .label .right {
-      background: url("https://t1.daumcdn.net/localimg/localimages/07/2011/map/storeview/tip_r.png") -1px
+      background: url("https://t1.kakaocdn.net/localimg/localimages/07/2011/map/storeview/tip_r.png") -1px
         0 no-repeat;
       display: inline-block;
       height: 24px;
@@ -143,7 +143,7 @@ const CustomOverlay2Style = () => (
       position: relative;
       width: 360px;
       height: 350px;
-      background: url("https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/box_movie.png")
+      background: url("https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/box_movie.png")
         no-repeat;
       padding: 15px 10px;
     }
@@ -160,7 +160,7 @@ const CustomOverlay2Style = () => (
       color: #fff;
       font-size: 16px;
       font-weight: bold;
-      background: url("https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/arrow_white.png")
+      background: url("https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/arrow_white.png")
         no-repeat right 120px center;
       margin-bottom: 8px;
     }
@@ -168,7 +168,7 @@ const CustomOverlay2Style = () => (
       position: relative;
       width: 247px;
       height: 136px;
-      background: url("https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/thumb.png")
+      background: url("https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/thumb.png")
         no-repeat;
       margin-bottom: 8px;
     }
@@ -182,7 +182,7 @@ const CustomOverlay2Style = () => (
       height: 48px;
       top: 0;
       left: 0;
-      background: url("https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/triangle.png")
+      background: url("https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/triangle.png")
         no-repeat;
       padding: 6px;
       font-size: 18px;
@@ -222,7 +222,7 @@ const CustomOverlay2Style = () => (
       right: 25px;
       width: 5px;
       height: 3px;
-      background: url("https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/updown.png")
+      background: url("https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/updown.png")
         no-repeat;
     }
     .overlaybox li .up {
@@ -260,7 +260,7 @@ const CategoryMarkerStyle = () => (
     .category .menu_selected {background:#FF5F4A;color:#fff;border-left:1px solid #915B2F;border-right:1px solid #915B2F;margin:0px;}
     .category ul{display:flex}
     .category li{list-style:none;float:left;width:50px;height:50px;margin:0 !important;padding-top:5px;cursor:pointer;}
-    .category .ico_comm {display:block;margin:0 auto 2px;width:22px;height:26px;background:url('https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/category.png') no-repeat;}
+    .category .ico_comm {display:block;margin:0 auto 2px;width:22px;height:26px;background:url('https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/category.png') no-repeat;}
     .category .ico_coffee {background-position:-10px 0;}
     .category .ico_store {background-position:-10px -36px;}
     .category .ico_carpark {background-position:-10px -72px;}
@@ -271,12 +271,12 @@ const CategoryMarkerStyle = () => (
 const CalculatePolylineDistanceStyle = () => (
   <Head>
     <style>{`
-    .dot {overflow:hidden;float:left;width:12px;height:12px;background: url('https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/mini_circle.png');}
+    .dot {overflow:hidden;float:left;width:12px;height:12px;background: url('https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/mini_circle.png');}
     .dotOverlay {color:#000;position:relative;bottom:10px;border-radius:6px;border: 1px solid #ccc;border-bottom:2px solid #ddd;float:left;font-size:12px;padding:5px;background:#fff;}
     .dotOverlay li {display:block;}
     .dotOverlay:nth-of-type(n) {border:0; box-shadow:0px 1px 2px #888;}
     .number {font-weight:bold;color:#ee6152;}
-    .dotOverlay:after {content:'position:absolute;margin-left:-6px;left:50%;bottom:-8px;width:11px;height:8px;background:url('https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/vertex_white_small.png')}
+    .dotOverlay:after {content:'position:absolute;margin-left:-6px;left:50%;bottom:-8px;width:11px;height:8px;background:url('https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/vertex_white_small.png')}
     .distanceInfo {position:relative;list-style:none;margin:0;}
     .distanceInfo .label {display:inline-block;width:50px;}
     .distanceInfo:after {content:none;}
@@ -341,14 +341,14 @@ const RemovableCustomOverlayStyle = () => (
     .wrap .info {width: 286px;height: 120px;border-radius: 5px;border-bottom: 2px solid #ccc;border-right: 1px solid #ccc;overflow: hidden;background: #fff;}
     .wrap .info:nth-child(1) {border: 0;box-shadow: 0px 1px 2px #888;}
     .info .title {padding: 5px 0 0 10px;height: 30px;background: #eee;border-bottom: 1px solid #ddd;font-size: 18px;font-weight: bold;}
-    .info .close {position: absolute;top: 10px;right: 10px;color: #888;width: 17px;height: 17px;background: url(https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/overlay_close.png);}
+    .info .close {position: absolute;top: 10px;right: 10px;color: #888;width: 17px;height: 17px;background: url(https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/overlay_close.png);}
     .info .close:hover {cursor: pointer;}
     .info .body {position: relative;overflow: hidden;}
     .info .desc {position: relative;margin: 13px 0 0 90px;height: 75px;}
     .desc .ellipsis {overflow: hidden;text-overflow: ellipsis;white-space: nowrap;}
     .desc .jibun {font-size: 11px;color: #888;margin-top: -2px;}
     .info .img {position: absolute;top: 6px;left: 5px;width: 73px;height: 71px;border: 1px solid #ddd;color: #888;overflow: hidden;}
-    .info:after {content: ;position: absolute;margin-left: -12px;left: 50%;bottom: 0;width: 22px;height: 12px;background: url(https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/vertex_white.png)}
+    .info:after {content: ;position: absolute;margin-left: -12px;left: 50%;bottom: 0;width: 22px;height: 12px;background: url(https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/vertex_white.png)}
     .info .link {color: #5085BB;}
     `}</style>
   </Head>
@@ -359,9 +359,9 @@ const MarkerWithCustomOverlayStyle = () => (
     <style>{`
     .customoverlay {position:relative;bottom:85px;border-radius:6px;border: 1px solid #ccc;border-bottom:2px solid #ddd;float:left;}
     .customoverlay:nth-of-type(n) {border:0; box-shadow:0px 1px 2px #888;}
-    .customoverlay a {display:block;text-decoration:none;color:#000;text-align:center;border-radius:6px;font-size:14px;font-weight:bold;overflow:hidden;background: #d95050;background: #d95050 url(https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/arrow_white.png) no-repeat right 14px center;}
+    .customoverlay a {display:block;text-decoration:none;color:#000;text-align:center;border-radius:6px;font-size:14px;font-weight:bold;overflow:hidden;background: #d95050;background: #d95050 url(https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/arrow_white.png) no-repeat right 14px center;}
     .customoverlay .title {display:block;text-align:center;background:#fff;margin-right:35px;padding:10px 15px;font-size:14px;font-weight:bold;}
-    .customoverlay:after {content:'';position:absolute;margin-left:-12px;left:50%;bottom:-12px;width:22px;height:12px;background:url('https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/vertex_white.png')}
+    .customoverlay:after {content:'';position:absolute;margin-left:-12px;left:50%;bottom:-12px;width:22px;height:12px;background:url('https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/vertex_white.png')}
     `}</style>
   </Head>
 )
@@ -393,7 +393,7 @@ const MarkerTrackerStyle = () => (
     <style>{`
     .node {
       position: absolute;
-      background-image: url(https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/sign-info-64.png);
+      background-image: url(https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/sign-info-64.png);
       cursor: pointer;
       width: 64px;
       height: 64px;
@@ -426,14 +426,14 @@ const MarkerTrackerStyle = () => (
       top: 9px;
       width: 48px;
       height: 48px;
-      background-image: url(https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/sign-info-48.png);
+      background-image: url(https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/sign-info-48.png);
     }
 
     .balloon {
       position: absolute;
       width: 60px;
       height: 60px;
-      background-image: url(https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/balloon.png);
+      background-image: url(https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/balloon.png);
       -ms-transform-origin: 50% 34px;
       -webkit-transform-origin: 50% 34px;
       transform-origin: 50% 34px;
@@ -449,8 +449,8 @@ const MoveRoadviewStyle = () => (
     /* 지도위에 로드뷰의 위치와 각도를 표시하기 위한 map walker 아이콘의 스타일 */
     .MapWalker {position:absolute;margin:-26px 0 0 -51px}
     .MapWalker .figure {position:absolute;width:25px;left:38px;top:-2px;
-        height:39px;background:url(https://t1.daumcdn.net/localimg/localimages/07/2018/pc/roadview_minimap_wk_2018.png) -298px -114px no-repeat}
-    .MapWalker .angleBack {width:102px;height:52px;background: url(https://t1.daumcdn.net/localimg/localimages/07/2018/pc/roadview_minimap_wk_2018.png) -834px -2px no-repeat;}
+        height:39px;background:url(https://t1.kakaocdn.net/localimg/localimages/07/2018/pc/roadview_minimap_wk_2018.png) -298px -114px no-repeat}
+    .MapWalker .angleBack {width:102px;height:52px;background: url(https://t1.kakaocdn.net/localimg/localimages/07/2018/pc/roadview_minimap_wk_2018.png) -834px -2px no-repeat;}
     .MapWalker.m0 .figure {background-position: -298px -114px;}
     .MapWalker.m1 .figure {background-position: -335px -114px;}
     .MapWalker.m2 .figure {background-position: -372px -114px;}
@@ -495,7 +495,7 @@ const RoadviewOverlay1Style = () => (
     .wrap_map {display:inline-block;width:50%;height:300px;position:relative}
     .wrap_roadview {display:inline-block;width:50%;height:300px;position:relative}
     .wrap_button {position:absolute;left:15px;top:12px;z-index:2}
-    .btn_comm {border:none;float:left;display:block;width:70px;height:27px;background:url(https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/sample_button_control.png) no-repeat}
+    .btn_comm {border:none;float:left;display:block;width:70px;height:27px;background:url(https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/sample_button_control.png) no-repeat}
     .btn_linkMap {background-position:0 0;}
     .btn_resetMap {background-position:-69px 0;}
     .btn_linkRoadview {background-position:0 0;}
@@ -526,10 +526,10 @@ const RoadviewWithMapButtonStyle = () => (
     #container {overflow:hidden;height:300px;position:relative;}
     #rvWrapper {width:50%;height:300px;top:0;right:0;position:absolute;z-index:0;}
     #container.view_roadview #mapWrapper {width: 50%;}
-    #roadviewControl {position:absolute;top:5px;left:5px;width:42px;height:42px;z-index: 1;cursor: pointer; background: url(https://t1.daumcdn.net/localimg/localimages/07/2018/pc/common/img_search.png) 0 -450px no-repeat;}
+    #roadviewControl {position:absolute;top:5px;left:5px;width:42px;height:42px;z-index: 1;cursor: pointer; background: url(https://t1.kakaocdn.net/localimg/localimages/07/2018/pc/common/img_search.png) 0 -450px no-repeat;}
     #roadviewControl.active {background-position:0 -350px;}
     #close {position: absolute;padding: 4px;top: 5px;left: 5px;cursor: pointer;background: #fff;border-radius: 4px;border: 1px solid #c8c8c8;box-shadow: 0px 1px #888;}
-    #close .img {display: block;background: url(https://t1.daumcdn.net/localimg/localimages/07/mapapidoc/rv_close.png) no-repeat;width: 14px;height: 14px;}
+    #close .img {display: block;background: url(https://t1.kakaocdn.net/localimg/localimages/07/mapapidoc/rv_close.png) no-repeat;width: 14px;height: 14px;}
     `}</style>
   </Head>
 )

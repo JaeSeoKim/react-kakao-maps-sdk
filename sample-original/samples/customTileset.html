@@ -13,8 +13,8 @@
       src="//dapi.kakao.com/v2/maps/sdk.js?appkey=발급받은 APP KEY를 사용하세요"
     ></script>
     <script>
-      var domain = "https://i1.daumcdn.net"
-      var path = "/dmaps/apis/openapi/sampleimg/"
+      var domain = "https://t1.kakaocdn.net"
+      var path = "/mapapisdoc/resource/images/"
       var plan = function (x, y, z) {
         y = -y - 1
         var limit = Math.ceil(3 / Math.pow(2, z))
@@ -22,7 +22,7 @@
         if (0 <= y && y < limit && 0 <= x && x < limit) {
           return domain + path + "planh" + z + "_" + y + "_" + x + ".png"
         } else {
-          return "https://i1.daumcdn.net/dmaps/apis/white.png"
+          return "https://t1.kakaocdn.net/mapapisdoc/resource/images/white.png"
         }
       }
 

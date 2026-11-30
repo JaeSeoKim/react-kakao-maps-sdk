@@ -428,11 +428,9 @@ function(){
         )}
         {clickedArea && (
           <MapInfoWindow position={clickedArea.position}>
-            <img
-              alt="close"
-              width="14"
-              height="13"
-              src="http://t1.daumcdn.net/localimg/localimages/07/mapjsapi/2x/bt_close.gif"
+            <button
+              type="button"
+              aria-label="닫기"
               style={{
                 position: "absolute",
                 right: "5px",
@@ -440,7 +438,9 @@ function(){
                 cursor: "pointer",
               }}
               onClick={() => setClickedArea(null)}
-            ></img>
+            >
+              ×
+            </button>
             <div className="info">
               <div className="title">{clickedArea.name}</div>
               <div className="size">
