@@ -10,8 +10,8 @@ sidebar_position: 22
 ```jsx live
 function(){
   const Main = () => {
-    const domain = 'https://i1.daumcdn.net'
-    const path = '/dmaps/apis/openapi/sampleimg/'
+    const domain = 'https://t1.kakaocdn.net'
+    const path = '/mapapisdoc/resource/images/'
 
     const plan = (x, y, z) => {
       y = -y - 1
@@ -20,7 +20,7 @@ function(){
       if (0 <= y && y < limit && 0 <= x && x < limit) {
         return domain + path + "planh" + z + "_" + y + "_" + x + ".png"
       } else {
-        return "https://i1.daumcdn.net/dmaps/apis/white.png"
+        return "https://t1.kakaocdn.net/mapapisdoc/resource/images/white.png"
       }
     }
 

@@ -39,11 +39,9 @@ function(){
         {/* 인포윈도우에 표출될 내용으로 HTML 문자열이나 React Component가 가능합니다 */}
         {isOpen && (
           <div style={{ minWidth: "150px" }}>
-            <img
-              alt="close"
-              width="14"
-              height="13"
-              src="https://t1.daumcdn.net/localimg/localimages/07/mapjsapi/2x/bt_close.gif"
+            <button
+              type="button"
+              aria-label="닫기"
               style={{
                 position: "absolute",
                 right: "5px",
@@ -51,7 +49,9 @@ function(){
                 cursor: "pointer",
               }}
               onClick={() => setIsOpen(false)}
-            />
+            >
+              ×
+            </button>
             <div style={{ padding: "5px", color: "#000" }}>Hello World!</div>
           </div>
         )}
