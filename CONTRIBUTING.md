@@ -169,3 +169,10 @@ import styleSource from "!!raw-loader!~samples/addMapCustomControl.style.tsx"
 
 현재 코드에서 개선할 부분에 대해서 PR를 보내주시면 됩니다.
 언제든지 기여에 대해서는 언제나 환영합니다.!
+
+## 문서 배포
+
+- 최초 1회, 저장소의 **Settings → Pages → Build and deployment → Source**를 **GitHub Actions**로 설정합니다. **Custom domain**은 `react-kakao-maps-sdk.jaeseokim.dev`를 유지합니다.
+- 저장소의 Actions secret `KAKAOMAP_API_KEY`는 지도 E2E와 배포 문서의 예제에 필요합니다.
+- 수동 배포: **Actions → docs → Run workflow**에서 `main`을 선택합니다. 문서 빌드와 지도 E2E가 모두 성공한 경우에만 같은 실행에서 생성한 결과물을 배포합니다.
+- `main`에 문서 또는 샘플 관련 변경을 푸시하면 동일한 배포 흐름이 자동 실행됩니다. PR에서는 배포 없이 문서를 빌드합니다.
