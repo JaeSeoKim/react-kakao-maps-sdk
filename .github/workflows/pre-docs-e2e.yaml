@@ -1,63 +1,57 @@
 name: pre-docs-e2e
 on:
-  workflow_dispatch:
+  workflow_call:
     inputs:
-      work:
-        description: 작업 트리거
-        required: false
-  push:
-    branches:
-      - main
-    paths:
-      - "docs/**"
-      - "packages/react-kakao-maps-sdk/src/**"
-      - "packages/react-kakao-maps-sdk/__test__/**"
+      artifact-name:
+        type: string
+        default: playwright-report
+      retention-days:
+        type: number
+        default: 7
+    secrets:
+      KAKAOMAP_API_KEY:
+        required: true
 
-env:
-  CI: true
-  KAKAOMAP_API_KEY: ${{ secrets.KAKAOMAP_API_KEY }}
-  VITE_KAKAOMAP_API_KEY: ${{ secrets.KAKAOMAP_API_KEY }}
+permissions:
+  contents: read
 
 jobs:
   test:
     timeout-minutes: 60
-    runs-on: ubuntu-latest
+    # Playwright is locked to 1.37, which ships Ubuntu 22.04 dependencies.
+    runs-on: ubuntu-22.04
     steps:
-      - uses: actions/checkout@v3
-      - uses: actions/setup-node@v3
+      - uses: actions/checkout@v5
         with:
-          node-version: 18
-      - uses: pnpm/action-setup@v2
+          persist-credentials: false
+      - uses: pnpm/action-setup@v4
         with:
-          version: 8
-          run_install: false
-      - name: Get pnpm store directory
-        shell: bash
-        run: |
-          echo "STORE_PATH=$(pnpm store path --silent)" >> $GITHUB_ENV
-      - uses: actions/cache@v3
-        name: Setup pnpm cache
+          version: 9.15.9
+      - uses: actions/setup-node@v5
         with:
-          path: ${{ env.STORE_PATH }}
-          key: ${{ runner.os }}-pnpm-store-${{ hashFiles('**/pnpm-lock.yaml') }}
-          restore-keys: |
-            ${{ runner.os }}-pnpm-store-
+          node-version: 22
+          cache: pnpm
       - name: Install dependencies
-        run: pnpm install
-      - name: Install Playwright Browsers
+        run: pnpm install --frozen-lockfile
+      - name: Install Playwright Chromium
         working-directory: packages/react-kakao-maps-sdk
-        run: npx playwright install --with-deps chromium
-      - name: Make Playwright tests snapshot
+        run: pnpm exec playwright install --with-deps chromium
+      - name: Generate reference snapshots and run Playwright tests
         working-directory: packages/react-kakao-maps-sdk
         run: |
+          if [[ -z "$KAKAOMAP_API_KEY" ]]; then
+            echo "::error::KAKAOMAP_API_KEY is required for map integration tests"
+            exit 1
+          fi
           pnpm run test -u
-      - name: Run Playwright tests
-        working-directory: packages/react-kakao-maps-sdk
-        run: |
           pnpm run test
-      - uses: actions/upload-artifact@v3
+        env:
+          KAKAOMAP_API_KEY: ${{ secrets.KAKAOMAP_API_KEY }}
+          VITE_KAKAOMAP_API_KEY: ${{ secrets.KAKAOMAP_API_KEY }}
+          PLAYWRIGHT_HTML_OPEN: never
+      - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: playwright-report
+          name: ${{ inputs.artifact-name }}
           path: packages/react-kakao-maps-sdk/playwright-report/
-          retention-days: 7
+          retention-days: ${{ inputs.retention-days }}
