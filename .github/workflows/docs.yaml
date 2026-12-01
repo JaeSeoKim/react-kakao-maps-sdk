@@ -2,7 +2,6 @@ name: docs
 on:
   pull_request:
     branches: [main]
-    types: [labeled]
   push:
     branches: [main]
     paths:
@@ -27,11 +26,7 @@ concurrency:
 
 jobs:
   build:
-    if: >-
-      github.ref == 'refs/heads/main' ||
-      (github.event_name == 'pull_request' &&
-       github.event.label.name == 'ci-approved' &&
-       github.event.sender.login == github.repository_owner)
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5

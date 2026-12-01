@@ -2,7 +2,6 @@ name: pr-e2e
 on:
   pull_request:
     branches: [main]
-    types: [labeled]
 
 permissions:
   contents: read
@@ -11,8 +10,6 @@ jobs:
   test:
     # Fork PRs cannot access the Kakao Maps secret. The docs build still runs.
     if: >-
-      github.event.label.name == 'ci-approved' &&
-      github.event.sender.login == github.repository_owner &&
       github.event.pull_request.head.repo.full_name == github.repository &&
       github.event.pull_request.user.login != 'dependabot[bot]'
     uses: ./.github/workflows/pre-docs-e2e.yaml
